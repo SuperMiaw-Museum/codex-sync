@@ -1,3 +1,8 @@
+> This project is no longer maintained and has been superseded by
+> [few-sync](https://github.com/FewFewSoft/few-sync).
+>
+> Existing versions remain available for historical reference.
+
 # codex-sync
 
 Synchronize local project directories with a remote host using SSH and rsync.
